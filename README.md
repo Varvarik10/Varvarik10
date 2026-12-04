@@ -26,7 +26,7 @@
 ### Languages and Tools
 
 <div align="center">
-  <img src="https://icon-marquee.giann.dev/v1/marquee?i=html,css,js,react,nodejs,git,vscode&size=48" width="100%" alt="Animated Skills"/>
+  <img src="https://icon-marquee.giann.dev/v1/marquee?i=html,css,js,git,vscode&size=48" width="100%" alt="Animated Skills"/>
 </div>
 
 <br>
@@ -39,9 +39,6 @@
   &nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="48" alt="JavaScript"/>
   &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="48" alt="React"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="48" alt="Node.js"/>
 </p>
 
 ---
